@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML SEMANTIK</title>
+</head>
+<style>
+    body {
+        background-color: antiquewhite;
+        height: 100dvh;
+        width: 100dvw;
+        margin: 0;
+        display: flex;
+        flex-direction: column;
+    }
+
+    header {
+        background-color: moccasin;
+        flex: 2;
+    }
+
+    nav {
+        background-color: azure;
+        flex: 1;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        
+    }
+
+    main {
+        background-color: bisque;
+        flex: 7;
+        display: flex;
+        flex-direction: row;
+    }
+
+    main > section {
+        flex: 3;
+        background-color: beige;
+    }
+
+    footer {
+        background-color: darkcyan;
+        flex: 2;
+        display: flex;
+        flex-direction: row;
+    }
+
+    footer > section {
+        flex: 1;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 10px;
+        justify-content: center;
+    }
+
+    p {
+        font-size: 25px;
+    }
+
+    a {
+        text-decoration: none;
+        background-color: bisque;
+        color: black;
+        padding: 5px 10px 5px 10px;
+        border-radius: 5px;
+    }
+
+    aside {
+        flex: 1;
+        background-color: burlywood;
+    }
+
+    img {
+        height: 50px;
+        width: 50px;
+    }
+
+</style>
+<body>
+    <header>
+        <h2>Website Saya</h2>
+        <p>Belajar HTML Semantik</p>
+    </header>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Artikel</a>
+        <a href="#">Kontak</a>
+    </nav>
+    <main>
+        <section> 
+            section
+        </section>
+        <aside>
+            sidebar
+        </aside>
+    </main>
+    <footer>
+        <section>
+            <img src="img/ig.png" alt="">
+            <p>Instagram</p>
+        </section>
+        <section>
+            <img src="img/wa.png" alt="">
+            <p>WhatsApp</p>
+        </section>
+        <section>
+            <img src="img/tiktok.png" alt="">
+            <p>Tiktok</p>
+        </section>
+        <section>
+            <img src="img/qrcode.png" alt="">
+            <p>QR</p>
+        </section>
+    </footer>
+</body>
+</html>
